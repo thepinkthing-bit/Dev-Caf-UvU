@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Sankofa Display",Arial, sans-serif;
+  background-color: #8d8f91;
+  color: #000000;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #201f1e;
+  color: #96e6ff;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.anta-regular {
+  font-family: "Anta", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1, h2 {
+  font-family: "Anta", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+}
+
+p {
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+nav a {
+    background-color: #000000;
+    color: #96e6ff;
+    text-decoration: none;
+    margin: 2rem;
+    border-radius: 8px;
+    transition: background-color 0.3s, transform 0.2s;
+    padding: 0.6rem 1.2rem;
+}
+
+nav a:hover {
+  background-color: #96e6ff;
+  color: #0e0501;
+}
+
+main {
+    text-align: center;
+}
+
+alimentos img {
+  width: 100%;
+  max-width: none;
+  height: 350px;
+  object-fit: cover;
+}
+
+ul {
+    list-style-type: none;
+    text-align: center;
+    font-size: 60px;
+}
+
+article {
+    list-style-type: none;
+    text-align: center;
+    font-size: 60px;
+}
+
+.img-sobre {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1rem auto;
+  border-radius: 12px;
+}
+
+#sobre {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+#banner img {
+  display: block;
+  width: 100%;
+  width: 800px;
+  height: auto;
+  margin: 1rem auto;
+  border-radius: 12px;
+}
