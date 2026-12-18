@@ -4,6 +4,15 @@
   box-sizing: border-box;
 }
 
+root {
+  --primary-color: #96e6ff;
+  --secondary-color: #000000;
+  --background-color: #8d8f91;
+  --text-color: #000000;
+  --header-background-color: #201f1e;
+  --header-text-color: #94e6ff;
+}
+
 body {
   font-family: "Sankofa Display",Arial, sans-serif;
   background-color: #8d8f91;
@@ -13,15 +22,44 @@ body {
 
 header {
   background-color: #201f1e;
-  color: #96e6ff;
-  padding: 1.5rem;
+  color: #94e6ff;
+  padding: 0.1rem;
   text-align: center;
+  box-shadow: 0 5px 14px #94e6ff;
 }
 
 .container {
   max-width: 1000px;
   margin: 0 auto;
-  padding: 2rem;
+  padding: 0.5rem;
+}
+
+#container-logo {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#container-logo img {
+    width: 100px;
+    height: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+#container-logo img {
+    display: block;
+    margin: 0 auto;
+    width: 100px;
+    border: none;
+    outline: none;
+    box-shadow: none;
 }
 
 .anta-regular {
@@ -30,16 +68,36 @@ header {
   font-style: normal;
 }
 
-h1, h2 {
+h1 {
   font-family: "Anta", sans-serif;
-  font-weight: 400;
+  font-weight: 100;
   font-style: normal;
   text-align: center;
 }
 
+h2, h3 {
+   font-family: 'Silkscreen', sans-serif;
+}
+
+h3:hover {
+  border: 2px dashed #96e6ff;
+  background-color: #000000;
+  color: #96e6ff;
+  transition: color 0.4s ease;
+   transition: background-color 0.10s, transform 0.5s;
+}
+
+h2:hover {
+  border: 2px dashed #96e6ff;
+  background-color: #000000;
+  color: #96e6ff;
+  transition: color 0.4s ease;
+   transition: background-color 0.10s, transform 0.5s;
+}
+
 p {
-    font-size: 30px;
-    font-weight: 400;
+    font-size: 50px;
+    font-weight: 200;
     line-height: 1.5;
 }
 
@@ -47,15 +105,21 @@ nav a {
     background-color: #000000;
     color: #96e6ff;
     text-decoration: none;
-    margin: 2rem;
+    margin: 30px;
     border-radius: 8px;
     transition: background-color 0.3s, transform 0.2s;
-    padding: 0.6rem 1.2rem;
+    padding: 20px;
+    font-family: 'Silkscreen', sans-serif;
+    box-shadow: inset 0 0 10px rgba(150, 230, 255, 0.5);
+    border: 2px dashed #96e6ff;
+    width: 200px;
 }
 
 nav a:hover {
   background-color: #96e6ff;
   color: #0e0501;
+  box-shadow: inset 0 0 10px #00000080;
+  border-color: #0e0501;
 }
 
 main {
@@ -67,12 +131,14 @@ alimentos img {
   max-width: none;
   height: 350px;
   object-fit: cover;
+  border: 4px solid #96e6ff;
+  border-radius: 15px;
 }
 
 ul {
     list-style-type: none;
     text-align: center;
-    font-size: 60px;
+    font-size: 100px;
 }
 
 article {
@@ -96,10 +162,145 @@ article {
 }
 
 #banner img {
-  display: block;
+  display: flex;
   width: 100%;
   width: 800px;
   height: auto;
   margin: 1rem auto;
   border-radius: 12px;
+  border: 10px solid #96e6ff;
+}
+
+.silkscreen-regular {
+  font-family: "Silkscreen", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.silkscreen-bold {
+  font-family: "Silkscreen", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.cardapio {
+    border: 10px dashed #96e6ff;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 30px auto;
+    
+}
+
+#sobre-nos {
+    border: 10px dashed #96e6ff;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 30px auto;
+}
+
+.cardapio article ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    list-style: none;
+    padding: 0;
+    margin: 20px auto;
+}
+
+.cardapio article ul li {
+    background-color: #96e6ff;
+    color: #000000;
+    padding: 12px 25px;
+    border-radius: 50px;
+    width: 80%;
+    max-width: 4500px;
+    text-align: center;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.cardapio article ul li:hover {
+    background-color: #000000;
+    color: #96e6ff;
+    transform: scale(1.03);
+}
+
+footer {
+  text-align: center;
+}
+
+.menu-dropdown {
+    width: 100%;
+    text-align: center;
+}
+
+.menu-dropdown summary {
+    background: #000;
+    color: #96e6ff;
+    border: 2px dashed #96e6ff;
+    padding: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    list-style: none;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.menu-dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+.menu-dropdown[open] .menu-opcoes {
+    display: flex;
+}
+
+.menu-opcoes {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+.menu-opcoes a {
+    border: 2px dashed #96e6ff;
+    width: 50%;
+    padding: 20px;
+    margin: 5px auto;
+    box-sizing: border-box;
+}
+
+.menu-opcoes a:hover {
+    border-color: #0e0501;
+}
+
+.voltar-cardapio {
+    display: block;
+    width: fit-content;
+    margin: 25px auto;
+    padding: 10px 25px;
+
+    background-color: #000;
+    color: #96e6ff;
+
+    border: 2px dashed #96e6ff;
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-family: 'Silkscreen', sans-serif;
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.voltar-cardapio:hover {
+    background-color: #96e6ff;
+    color: #000;
+    border: 2px dashed #000;
+    transform: translateY(-3px);
+}
+
+html {
+    scroll-behavior: smooth;
 }

@@ -1,0 +1,327 @@
+/* ---------- Base ---------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* "body >" evita pegar os <header> de dentro do cardápio */
+body > header {
+  width: 100%;
+  max-width: 100%;
+}
+
+body > header nav {
+  display: flex;
+  flex-wrap: wrap;            /* links podem quebrar de linha */
+  justify-content: center;
+  gap: 12px;
+}
+
+#banner img {
+  width: 100%;
+}
+
+/* ---------- Telas pequenas ---------- */
+@media (max-width: 700px) {
+
+  /* Cabeçalho */
+  body > header {
+    padding: 12px 8px;
+  }
+
+  #container-logo img {
+    width: 70px;
+  }
+
+  /* Links do menu */
+  body > header nav {
+    gap: 8px;
+  }
+
+  body > header nav a {
+    margin: 0;
+    padding: 8px 12px;
+    font-size: 0.75rem;
+  }
+
+  /* Títulos */
+  h1 { font-size: 2.2rem; }
+  h2 { font-size: 1.5rem; }
+  h3 { font-size: 1.1rem; }
+
+  #banner p {
+    font-size: 1.1rem;
+  }
+
+  /* Cards do cardápio em uma coluna */
+  #cardapio {
+    display: flex;
+    flex-direction: column;
+    grid-template-columns: 1fr;   /* vale se o seu CSS usar grid */
+    gap: 16px;
+    padding: 16px;
+  }
+
+  #cardapio article {
+    width: 100%;
+    padding: 16px;
+  }
+
+  /* Seção "Sobre nós" empilhada */
+  #sobre {
+    display: flex;
+    flex-direction: column;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  #sobre-nos,
+  main,
+  footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  #cardapio ul {
+    flex-direction: column;   /* empilha os itens */
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0;
+    width: 100%;
+  }
+
+  #cardapio li {
+    width: 100%;
+    max-width: 100%;
+    flex: none;               /* anula flex-basis/flex-grow herdados */
+    min-height: 0;
+    height: auto;             /* o li está com 344px de altura */
+    font-size: 1rem;
+    padding: 12px;
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  #cardapio article {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .voltar-cardapio {
+    display: block;
+    width: 100%;
+    font-size: 0.8rem;
+    padding: 12px;
+    text-align: center;
+    letter-spacing: 0;        /* o espaçamento entre letras pode estar grande */
+    overflow-wrap: anywhere;
+  }
+
+  #cardapio article header h3 {
+    font-size: 0.9rem;
+    letter-spacing: 0;
+    padding: 10px 8px;
+  }
+
+  #cardapio {
+    border-width: 4px;
+    padding: 12px;
+  }
+
+  #sobre {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+  }
+
+  #conteiner-institucional,
+  #img-institucional {
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+  }
+
+  #conteiner-institucional p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 0 0 8px 0;
+    overflow-wrap: anywhere;   /* quebra palavras longas em vez de cortar */
+  }
+
+  .img-sobre {
+    width: 100%;
+    height: auto;
+  }
+
+  #sobre-nos {
+    padding: 12px;
+  }
+
+  .menu-opcoes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .menu-opcoes a {
+    width: 100%;
+    font-size: 0.7rem;
+    letter-spacing: 0;
+    padding: 10px 6px;
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  @media (max-width: 900px) {
+  /* ... todas as regras mobile que já estão aqui ... */
+  }
+
+  /* Tablet e celular deitado */
+@media (max-width: 900px) {
+  #cardapio ul {
+    flex-direction: column;
+    width: 100%;
+    padding: 0;
+  }
+
+  #cardapio li {
+    width: 100%;
+    height: auto;
+    flex: none;
+    font-size: 1.1rem;
+    padding: 12px;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Celular em pé */
+@media (max-width: 600px) {
+  #cardapio li { font-size: 1rem; }
+}
+}
+
+#btn-boas-vindas {
+  background-color: #000;
+  color: #87e5ff;
+  font-family: "Silkscreen", sans-serif;
+  font-size: 1rem;
+  padding: 12px 24px;
+  border: 2px dashed #87e5ff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+#btn-boas-vindas:hover {
+  background-color: #87e5ff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+#mensagem-boas-vindas {
+  font-size: 1.2rem;
+  margin: 12px 0;
+}
+
+#promocao {
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.botoes-promocao {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+#btn-revelar,
+#btn-restaurar {
+  background-color: #000;
+  color: #87e5ff;
+  font-family: "Silkscreen", sans-serif;
+  font-size: 0.9rem;
+  padding: 12px 20px;
+  border: 2px dashed #87e5ff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#btn-revelar:hover,
+#btn-restaurar:hover {
+  background-color: #87e5ff;
+  color: #000;
+}
+
+#texto-promocao {
+  font-size: clamp(1rem, 4.5vw, 2rem);
+  line-height: 1.4;
+  max-width: 100%;
+  padding: 0 12px;
+  overflow-wrap: anywhere;   /* quebra palavras longas em vez de cortar */
+}
+
+#conteiner-institucional p {
+  font-size: clamp(1rem, 4.5vw, 1.8rem);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* Classe que oculta as informações */
+.oculto {
+  display: none;
+}
+
+.detalhes {
+  font-size: 0.9rem;
+  margin-top: 8px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.btn-detalhes {
+  background-color: #000;
+  color: #87e5ff;
+  font-family: "Silkscreen", sans-serif;
+  font-size: 0.75rem;
+  padding: 6px 12px;
+  border: 2px dashed #87e5ff;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.btn-detalhes:hover {
+  background-color: #87e5ff;
+  color: #000;
+}
+
+#cardapio li {
+  flex-direction: column;
+  align-items: center;
+}
+
+#cardapio li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: auto;
+  min-height: 0;
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  padding: 16px;
+}
+
+#cardapio .detalhes {
+  font-size: 1rem;
+  text-align: center;
+  max-width: 90%;
+}

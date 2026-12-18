@@ -5,16 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dev Café</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style2.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Anta&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="Imagens/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body class="anta-regular">
     <header>
         <div id="container-logo">
-            <a href="https://www.google.com" target="_blank">
-                <img src="imagens/dev-cafe.png.png" alt="Dev Café - Mascote Python" width="100px">
-            </a>
+            <div>
+                <img src="Imagens/Python.png" alt="Dev Café - Mascote Python" width="100px">
+            </div>
         </div>
         <nav>
             <a href="#inicio">Início</a>
@@ -28,51 +34,114 @@
         <article id="banner">
             <h1>Dev Café</h1>
             <p>Uma pausa para quem ama café e tecnologia :D</p>
+            <button id="btn-boas-vindas">Seja bem-vindo Dev ~>°）ニニニニ＝～</button>
+            <p id="mensagem-boas-vindas"></p>
             <img src="imagens/dev-cafe2.png.jpeg" alt="Banner do Dev Café">
         </article>
     </main>
-
+    <section id="promocao">
+       <header>
+         <h2>Promoção do dia </h2>
+       </header>
+       <p id="texto-promocao">Temos uma surpresa para você querido Desenvolvedor! </p>
+        <div class="botoes-promocao">
+          <button id="btn-revelar">Revelar promoção</button>
+          <button id="btn-restaurar">Restaurar mensagem</button>
+        </div>
+    </section>
     <section id="cardapio" class="cardapio comida">
         <header>
-            <h2>Nosso cardápio</h2>
+            <details class="menu-dropdown">
+              <summary>Nosso cardápio ▼</summary>
+                <nav class="menu-opcoes">
+                  <a href="#bebidas">🐍 Bebidas</a>
+                  <a href="#comidas">🐈  Comidas</a>
+                  <a href="#sobremesas">🐺 Sobremesas</a>
+                </nav>
+            </details>
         </header>
 
-        <article class="alimentos">
+        <article class="bebidas" id="bebidas">
             <header>
                 <img src="imagens/dev-cafe.png.png" alt="Bebidas do Sr.Python">
                 <h3>Bebidas do Sr.Python (Python)</h3>
             </header>
             <ul>
-                <li>C puro - R$ 6,00</li>
-                <li>Python Capuccino - R$ 12,00</li>
-                <li>Java Script quente - R$ 14,00</li>
+                <li>
+                  C puro - R$ 6,00
+                  <button class="btn-detalhes">Ver detalhes</button>
+                  <p class="detalhes oculto">Espresso curto e forte, 50 ml. Grãos 100% arábica, sem leite nem açúcar.</p>
+                </li>
+                <li>
+                  Python Capuccino - R$ 12,00
+                  <button class="btn-detalhes">Ver detalhes</button>
+                  <p class="detalhes oculto">Copo de 250 ml. Espresso, leite vaporizado e espuma cremosa com canela.</p>
+                </li>
+                <li>
+                  Java Script quente - R$ 14,00
+                  <button class="btn-detalhes">Ver detalhes</button>
+                  <p class="detalhes oculto">Copo de 300 ml. Café coado com chocolate e toque de baunilha, servido bem quente.</p>
+                </li>
             </ul>
+            <a href="#cardapio" class="voltar-cardapio">
+             ↑ Voltar ao cardápio
+            </a>
         </article>
         <hr>
 
-        <article class="comidas">
+        <article class="comidas" id="comidas">
             <header>
                 <img src="imagens/dev-cafe2.png.jpeg" alt="Comidas do Sr.C++">
                 <h3>Comidas do Sr.C++ (Gineta)</h3>
             </header>
             <ul>
-                <li>Pão de queijo - R$ 5,00</li>
-                <li>Croissant - R$ 10,00</li>
-                <li>Torta salgada - R$ 9,00</li>
+                <li>
+                  Pão de queijo - R$ 5,00
+                  <button class="btn-detalhes">Ver detalhes</button>
+                  <p class="detalhes oculto">Porção com 3 unidades (150 g). Ingredientes: polvilho, queijo minas, leite e ovos.</p>
+                </li>
+                <li>
+                  Croissant - R$ 10,00
+                  <button class="btn-detalhes">Ver detalhes</button>
+                  <p class="detalhes oculto">Unidade de 80 g, folhado e amanteigado. Ingredientes: farinha de trigo, manteiga e fermento.</p>
+                </li>
+                <li>
+                  Torta salgada - R$ 9,00
+                <button class="btn-detalhes">Ver detalhes</button>
+                <p class="detalhes oculto">Fatia de 150 g. Recheio de frango com requeijão e milho.</p>
+                </li>
             </ul>
+            <a href="#cardapio" class="voltar-cardapio">
+              ↑ Voltar ao cardápio
+            </a>
         </article>
         <hr>
 
-        <article class="sobremesas">
+        <article class="sobremesas" id="sobremesas">
             <header>
                 <img src="imagens/dev-cafe.png.png" alt="Sobremesas da Sra.Java">
                 <h3>Sobremesas da Sra.Java (Loba)</h3>
             </header>
             <ul>
-                <li>Bolo de chocolate - R$ 8,00</li>
-                <li>Cookie - R$ 3,00</li>
-                <li>Brownie - R$ 6,00</li>
+                <li>
+                  Bolo de chocolate - R$ 8,00
+                  <button class="btn-detalhes">Ver detalhes</button>
+                  <p class="detalhes oculto">Fatia de 120 g. Massa fofinha de chocolate com cobertura de brigadeiro.</p>
+                </li>
+                <li>
+                  Cookie - R$ 3,00
+                  <button class="btn-detalhes">Ver detalhes</button>
+                  <p class="detalhes oculto">Unidade de 60 g. Gotas de chocolate e aveia, crocante por fora e macio por dentro.</p>
+                </li>
+                <li>
+                  Brownie - R$ 6,00
+                  <button class="btn-detalhes">Ver detalhes</button>
+                  <p class="detalhes oculto">Fatia de 100 g. Chocolate meio amargo, manteiga, ovos e nozes.</p>
+                  </li>
             </ul>
+            <a href="#cardapio" class="voltar-cardapio">
+              ↑ Voltar ao cardápio
+            </a>
         </article>
     </section>
 
@@ -97,5 +166,7 @@
     <footer>
         Copyright - Dev Café
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
